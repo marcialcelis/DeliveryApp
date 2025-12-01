@@ -12,6 +12,6 @@
 -  Developed first with the Mobile First methodology, then for desktop.
 -  Compatible with all mobile devices and with a beautiful and pleasant user interface.
 
-🙏 Many thanks to the [Bedimcode] channel for their teachings
+🙏 Many thanks to the [Bedimcode] channel for their teachings.
 
 ![preview img](/preview.png)
