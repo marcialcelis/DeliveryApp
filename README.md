@@ -1,6 +1,6 @@
 # Responsive Delivery Website
 
-## Webpage created from the [Bedimcode] code
+## Webpage created from the [Bedimcode] channel
 
 ### Responsive Delivery Website
 
